@@ -8,18 +8,6 @@
     <atom:link href="https://book-blogger.github.io/RSS-Feeds-Public/history.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
     
     <item>
-      <title>testing</title>
-      <description>testing item 1 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate v</description>
-      <content:encoded><![CDATA[<p>#testing</p>
-<p>item 1</p>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-<p>item 2</p>
-]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 03:18:59 GMT</pubDate>
-      <guid isPermaLink="false">tag:book-blogger.github.io,2026-12-02:history/testing</guid>
-    </item>
-
-    <item>
       <title>Update</title>
       <description>new rss feed for change log and microblog have been set up using github so it&apos;s easier to maintain aha</description>
       <content:encoded><![CDATA[<p>new rss feed for change log and microblog have been set up using github so it&#39;s easier to maintain aha</p>
