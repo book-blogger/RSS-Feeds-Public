@@ -8,14 +8,6 @@
     <atom:link href="https://book-blogger.github.io/RSS-Feeds-Public/history.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
     
     <item>
-      <title>test-12.01.26</title>
-      <description></description>
-      <content:encoded><![CDATA[]]></content:encoded>
-      <pubDate>Wed, 02 Dec 2026 02:29:30 GMT</pubDate>
-      <guid isPermaLink="false">tag:book-blogger.github.io,2026-12-02:history/test-12-01-26</guid>
-    </item>
-
-    <item>
       <title>My First History Entry</title>
       <description>This is a test post to check that my RSS feed is working.</description>
       <content:encoded><![CDATA[<p>This is a test post to check that my RSS feed is working.</p>
