@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Website History</title>
-    <link>https://veronika.skin</link>
+    <link>https://horse.jp.net/history</link>
     <description>Updates and changes to Veronika&apos;s website.</description>
     <language>en-us</language>
     <atom:link href="https://book-blogger.github.io/RSS-Feeds-Public/history.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
