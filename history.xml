@@ -8,6 +8,17 @@
     <atom:link href="https://book-blogger.github.io/RSS-Feeds-Public/history.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
     
     <item>
+      <title>calendar wip</title>
+      <description>working on a calendar system for my microblog posts I don&apos;t know if I&apos;ll keep it since it&apos;s becoming a big project but it looks nice at least not much else</description>
+      <content:encoded><![CDATA[<p>working on a calendar system for my microblog posts</p>
+<p>I don&#39;t know if I&#39;ll keep it since it&#39;s becoming a big project but it looks nice at least</p>
+<p>not much else</p>
+]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 03:02:06 GMT</pubDate>
+      <guid isPermaLink="false">tag:book-blogger.github.io,2026-12-04:history/calendar_mb</guid>
+    </item>
+
+    <item>
       <title>Update</title>
       <description>new rss feed for change log and microblog have been set up using github so it&apos;s easier to maintain aha</description>
       <content:encoded><![CDATA[<p>new rss feed for change log and microblog have been set up using github so it&#39;s easier to maintain aha</p>
