@@ -11,7 +11,7 @@
       <title>post test</title>
       <description>testing post image Link text</description>
       <content:encoded><![CDATA[<p>testing post </p>
-<p><img src="https://s.dcave.net/cache/images/4/4d874d.png" alt="image" title="dragon"></p>
+<img src="undefined" style="max-width:100%;height:auto;display:block;" />
 <p><a href="https://www.markdownlang.com">Link text</a></p>
 ]]></content:encoded>
       <pubDate>Fri, 04 Dec 2026 17:53:36 GMT</pubDate>
