@@ -10,7 +10,7 @@
     <item>
       <title>title</title>
       <description>dragon</description>
-      <content:encoded><![CDATA[<p></p>
+      <content:encoded><![CDATA[<img src="https://dragcave.net/image/9bZGe.gif" alt="dragon" style="max-width:100%;height:auto;display:block;" />
 ]]></content:encoded>
       <pubDate>Fri, 04 Dec 2026 18:18:45 GMT</pubDate>
       <guid isPermaLink="false">tag:book-blogger.github.io,2026-12-04:posts/post_2</guid>
@@ -20,7 +20,7 @@
       <title>post test</title>
       <description>testing post image Link text</description>
       <content:encoded><![CDATA[<p>testing post </p>
-<p></p>
+<img src="https://dragcave.net/image/9bZGe.gif" alt="image" title="dragon" style="max-width:100%;height:auto;display:block;" />
 <p><a href="https://www.markdownlang.com">Link text</a></p>
 ]]></content:encoded>
       <pubDate>Fri, 04 Dec 2026 17:53:36 GMT</pubDate>
