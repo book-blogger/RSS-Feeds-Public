@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>posts</title>
+    <link>https://horse.jp.net</link>
+    <description>Posts from Veronika&apos;s website.</description>
+    <language>en-us</language>
+    <atom:link href="https://book-blogger.github.io/RSS-Feeds-Public/posts.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
+    
+    <item>
+      <title>post test</title>
+      <description>testing post image Link text</description>
+      <content:encoded><![CDATA[<p>testing post </p>
+<p><img src="https://s.dcave.net/cache/images/4/4d874d.png" alt="image" title="dragon"></p>
+<p><a href="https://www.markdownlang.com">Link text</a></p>
+]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 17:53:36 GMT</pubDate>
+      <guid isPermaLink="false">tag:book-blogger.github.io,2026-12-04:posts/post_1</guid>
+    </item>
+  </channel>
+</rss>
