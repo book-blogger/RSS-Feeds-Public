@@ -8,15 +8,6 @@
     <atom:link href="https://book-blogger.github.io/RSS-Feeds-Public/microblog.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
     
     <item>
-      <title>test</title>
-      <description>testing if this works</description>
-      <content:encoded><![CDATA[<p>testing if this works</p>
-]]></content:encoded>
-      <pubDate>Mon, 07 Dec 2026 19:27:11 GMT</pubDate>
-      <guid isPermaLink="false">tag:book-blogger.github.io,2026-12-07:microblog/test</guid>
-    </item>
-
-    <item>
       <title>git</title>
       <description>I kinda love github now...</description>
       <content:encoded><![CDATA[<p>I kinda love github now...</p>
