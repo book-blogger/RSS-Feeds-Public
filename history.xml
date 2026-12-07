@@ -8,6 +8,16 @@
     <atom:link href="https://book-blogger.github.io/RSS-Feeds-Public/history.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
     
     <item>
+      <title>new themes added</title>
+      <description>added Coffee (my favorite so far) and Cherry Blossom themes to the site reorganized and removed some elements that needed it</description>
+      <content:encoded><![CDATA[<p>added Coffee (my favorite so far) and Cherry Blossom themes to the site</p>
+<p>reorganized and removed some elements that needed it</p>
+]]></content:encoded>
+      <pubDate>Mon, 07 Dec 2026 19:24:01 GMT</pubDate>
+      <guid isPermaLink="false">tag:book-blogger.github.io,2026-12-07:history/newthemes</guid>
+    </item>
+
+    <item>
       <title>calendar wip</title>
       <description>working on a calendar system for my microblog posts I don&apos;t know if I&apos;ll keep it since it&apos;s becoming a big project but it looks nice at least not much else</description>
       <content:encoded><![CDATA[<p>working on a calendar system for my microblog posts</p>
